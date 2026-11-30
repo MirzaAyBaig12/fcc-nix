@@ -16,11 +16,11 @@
 
 let
   pname = "free-claude-code";
-  version = "6.19.58";
+  version = "6.19.61";
 
   src = fetchurl {
     url = "https://github.com/Alishahryar1/free-claude-code/releases/download/v${version}/free_claude_code-${version}-py3-none-any.whl";
-    hash = "sha256-hvysdigwHNPCERmsNznhWfvTWFW6oaXEjRWgVejZOEg=";
+    hash = "sha256-izPkUwHBmG/Hy7CH3PUR49sTOH/dCJhwvpqZe8KsIpM=";
   };
 
   python = python314Packages;
